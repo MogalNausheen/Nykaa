@@ -1,0 +1,122 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+         margin: 0;
+         padding: 10px;
+         color: #080808;
+         background-color: #f8c0e6;
+}
+.container {
+    margin-bottom: 40px;
+}
+.nykaa {
+    background-color: #e688cd;
+          padding: 10px;
+}
+.nykaa>ul {
+    list-style-type: none;
+           margin: 0;
+           padding: 0;
+           display: flex;
+           justify-content: space-around;
+           align-items: center;
+}
+.nykaa li {
+    display: inline;
+}
+.dropdown {
+    position: relative;
+}
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #9a9898;
+    min-width: 160px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    padding: 10px 0;
+    z-index: 100;
+}
+.dropdown-menu li {
+    padding: 8px 15px;
+    white-space: nowrap;
+}
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+.nykaa a {
+    padding: 2px;
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+.dropdown-menu a {
+    color: #030303;
+}
+/*.dropdown-menu li:hover {
+    background-color: #f8c0e6;
+}*/
+.nykaa a {
+    text-decoration: none;
+            color: #030303;
+            padding: 5px 15px;
+            position: relative;
+}
+.nykaa a:hover::after {
+     transform: scaleX(0);
+            transition: transform 0.3s ease-in-out;
+}
+.nykaa .login-btn {
+            background-color: #d117e6;
+            color: #fff;
+            border: none;
+            padding: 5px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+}
+
+.nausheen {
+     background-color: transparent;
+          border: none;
+          /*border-radius: 20px;
+          margin-bottom: 20px;*/
+          padding: 0;
+}
+.myntra {
+    display: grid;
+          gap: 10px;
+          background-color: #ffffff;
+          border-radius: 20px;
+          padding: 100px;
+          margin-bottom: 10px;
+}
+.shop {
+          background-color: #ffffff;
+          border: 1px solid #000000;
+          border-radius: 15px;
+          padding: 15px;
+          text-align: center;
+}
+.shop img {
+    width: 100%;
+    height: 200px;
+    display: flex;
+    object-fit: contain;
+}
+.shop p {
+    margin: 8px 0;
+    font-weight: bold;
+
+}
+.shop button {
+    margin: 5px;
+    padding: 8px 12px;
+    background-color: #e61785;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 2px 2px 2px #363636;
+    cursor: pointer;
+
+}
